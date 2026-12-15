@@ -1,0 +1,10 @@
+{
+  "name": "Meridian Weather",
+  "description": "Real-time meteorological dashboard with live REST API forecasts, interactive 24-hour telemetry charts, 7-day outlook, and air quality monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
